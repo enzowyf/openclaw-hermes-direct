@@ -1,0 +1,37 @@
+{
+  "name": "openclaw-plugin-hermes",
+  "version": "1.0.0",
+  "description": "Hermes AI agent integration for OpenClaw - bidirectional communication via Gateway methods, Tools, and Hooks",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "zod": "^3.22.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "openclaw": "2026.3.23",
+    "typescript": "^5.8.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "install": {
+      "npmSpec": "openclaw-plugin-hermes",
+      "defaultChoice": "npm",
+      "minHostVersion": ">=2026.3.22"
+    }
+  }
+}

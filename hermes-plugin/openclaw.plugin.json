@@ -1,0 +1,31 @@
+{
+  "id": "hermes",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "endpoint": {
+        "type": "string",
+        "format": "uri",
+        "description": "Hermes HTTP endpoint URL"
+      },
+      "token": {
+        "type": "string",
+        "description": "Auth token for Hermes requests"
+      },
+      "timeout": {
+        "type": "integer",
+        "minimum": 5,
+        "maximum": 120,
+        "default": 30,
+        "description": "Request timeout in seconds"
+      },
+      "enabled": {
+        "type": "boolean",
+        "default": true,
+        "description": "Enable Hermes integration"
+      }
+    }
+  }
+}
